@@ -13,7 +13,7 @@ st.set_page_config(
 
 # ---------------- Load Model ---------------- #
 
-pipe = joblib.load("model.pkl")
+pipe = joblib.load("model1.pkl")
 
 # ---------------- Custom CSS ---------------- #
 
